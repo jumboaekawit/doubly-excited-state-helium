@@ -1,0 +1,1 @@
+double CGCTable(int l1, int l2, int L, int m1, int m2, int M);
